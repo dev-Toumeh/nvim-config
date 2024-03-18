@@ -1,14 +1,5 @@
 return {
-	{
-	    "catppuccin/nvim", name = "catppuccin", priority = 1000
-	},
-	{
-    	'nvim-telescope/telescope.nvim', tag = '0.1.5',
-      dependencies = { 'nvim-lua/plenary.nvim', 'nvim-telescope/telescope.nvim', 'nvim-telescope/telescope-file-browser.nvim' }
-  },
-	{
-      "nvim-treesitter/nvim-treesitter", build = ":TSUpdate"
-  },
+
   {
       "nvim-neo-tree/neo-tree.nvim",
       branch = "v3.x",
