@@ -14,6 +14,7 @@ map("n", "P", '"+p', { desc = "Past yanked test" })
 
 -- LSP shortcuts
 map("n", "gd", vim.lsp.buf.definition, { desc = "Go to the definition" })
+map("n", "F", vim.diagnostic.open_float, { desc = "Open diagnostic float" })
 
 -- debug key maps
 vim.keymap.set("n", "<space>gb", dap.run_to_cursor)
@@ -30,6 +31,4 @@ map({ "n", "v" }, "<leader><leader>a", vim.lsp.buf.code_action, { desc = "Show c
 map("n", "<C-y>t", ":tabnew<CR>", { noremap = true, silent = true, desc = "Open a new tab" })
 
 -- markdown preview
--- map("n", "<C-s>","<Plug>(MarkdownPreview)")
--- map("n", "<M-s>","<Plug>(MarkdownPreviewStop)")
--- map("n", "<C-p>","<Plug>(MarkdownPreviewToggle)")
+map("n", "<leader>mp", "<cmd>MarkdownPreviewToggle<CR>", { desc = "Toggle Markdown preview" })

@@ -13,8 +13,12 @@ set tabstop=2
 set softtabstop=2
 set shiftwidth=2
 set spell
-set spelllang=en_us
+set spelllang=en_us,ar
 set spelloptions=camel
+set encoding=utf-8
+set termbidi
+set noarabicshape
+set norightleft
 
 " folding config
 set foldlevel=99
