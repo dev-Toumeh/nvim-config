@@ -6,9 +6,9 @@ function telescopeUnit.findFilesConfig()
 		local project_path = vim.fn.getcwd()
     local builtin = require("telescope.builtin")
 		local ignore_patterns = { ".git/", "vendor/", ".idea/", "cache/" }
-		local symfonyDevEnv = "~/PhpstormProjects/symfony-project"
+		local symfonyDevEnv = require("config.machine").symfony_project
 
-		if string.find(project_path, symfonyDevEnv) then
+		if symfonyDevEnv and vim.startswith(project_path, symfonyDevEnv) then
       print("Adding src/ to ignore patterns")
 			table.insert(ignore_patterns, "src")
     else

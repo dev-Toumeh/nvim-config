@@ -33,7 +33,7 @@ return {
 			dap.adapters.php = {
 				type = "executable",
 				command = "node",
-				args = { "~/.config/nvim/lua/utils/vscode-php-debug/out/phpDebug.js" },
+				args = { vim.fn.stdpath("config") .. "/lua/utils/vscode-php-debug/out/phpDebug.js" },
 			}
 
 			dap.configurations.php = {

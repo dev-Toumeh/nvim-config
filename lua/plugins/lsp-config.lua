@@ -66,7 +66,7 @@ return {
       vim.lsp.enable("intelephense")
 
       vim.lsp.config("jdtls", {
-        cmd = { "~/.local/share/nvim/mason/bin/jdtls" },
+        cmd = { vim.fn.stdpath("data") .. "/mason/bin/jdtls" },
         root_dir = function(target)
           local path = as_path(target)
           local marker = vim.fs.find({ "gradlew", ".git", "mvnw" }, { path = path, upward = true })[1]
@@ -118,7 +118,7 @@ return {
           yaml = {
             schemas = {
               ["https://raw.githubusercontent.com/compose-spec/compose-spec/master/schema/compose-spec.json"] =
-              "~/PhpstormProjects/php-dockerCompose-devstack",
+              require("config.machine").compose_schema_paths,
             },
           },
           redhat = {
